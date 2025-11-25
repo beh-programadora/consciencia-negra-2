@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz — Consciência Negra no Brasil</title>
+  <meta name="description" content="Quiz interativo sobre Consciência Negra no Brasil.">
+ <link rel="preload" href="styles/style.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Consciência Negra</a>
+      <nav class="site-nav" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">História</a></li>
+          <li><a href="personalidades.html">Personalidades</a></li>
+          <li><a href="desafios.html">Desafios</a></li>
+          <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero hero-alt">
+      <div class="container">
+        <h1>Quiz: Consciência Negra</h1>
+        <p>Teste seus conhecimentos sobre história, personalidades e desafios da Consciência Negra no Brasil.</p>
+      </div>
+    </section>
+
+    <section class="section-block container" aria-label="Quiz interativo">
+      <div id="quiz-container"></div>
+      <button id="submitQuiz" class="btn">Finalizar Quiz</button>
+      <div id="quiz-result" class="quiz-result"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Consciência Negra — Conteúdo educativo.</p>
+    </div>
+  </footer>
+
+  <script src="quiz.js" defer></script>
+</body>
+</html>
